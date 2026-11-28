@@ -1,3 +1,4 @@
+add_subdirectory(ArcCore)
 add_subdirectory(ArcCLI)
 
 add_executable(AscomRemoteController)
@@ -11,6 +12,7 @@ target_include_directories(AscomRemoteController PRIVATE
 )
 
 target_link_libraries(AscomRemoteController PRIVATE
+	ArcCore	
 	ArcCLI
 	CLI11::CLI11
 )
